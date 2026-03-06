@@ -1,0 +1,22 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:pro1"
+             x:Class="pro1.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            color x:key="PrimaryBackgroundColor">Bisque</Color>
+            color x:key="primaryTextColor">black</Color>
+    <!--Global Label Style
+    <style targettype="label">
+    <setter property="textcolor
+    value="{Staticresource PrimaryTextColor}"/>
+    </style>
+    <style x:key="headingstyle" targettype 
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
